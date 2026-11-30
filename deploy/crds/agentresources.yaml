@@ -1,0 +1,95 @@
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: agentresources.trust.trusted-discovery.dev
+spec:
+  group: trust.trusted-discovery.dev
+  names:
+    kind: AgentResource
+    listKind: AgentResourceList
+    plural: agentresources
+    singular: agentresource
+    shortNames:
+      - ard
+  scope: Namespaced
+  versions:
+    - name: v1alpha1
+      served: true
+      storage: true
+      subresources:
+        status: {}
+      schema:
+        openAPIV3Schema:
+          type: object
+          description: AgentResource declares an ARD v0.91 / AI Catalog v0.9.0 resource and its TrustManifests on Kubernetes.
+          properties:
+            spec:
+              type: object
+              required:
+                - entry
+              properties:
+                injectActorJwt:
+                  type: boolean
+                  description: If true, configures Substrate atenet-egress replaceHeaders to inject the Actor SPIFFE JWT out-of-process.
+                credentialProvider:
+                  type: string
+                  description: Optional Substrate credential provider name for out-of-process Authorization header injection.
+                entry:
+                  type: object
+                  x-kubernetes-preserve-unknown-fields: true
+                  required:
+                    - identifier
+                    - type
+                  properties:
+                    identifier:
+                      type: string
+                      pattern: "^urn:air:[a-zA-Z0-9.-]+:[a-zA-Z0-9._-]+(/[a-zA-Z0-9._-]+)*(:[a-zA-Z0-9._-]+)?$"
+                    displayName:
+                      type: string
+                    type:
+                      type: string
+                    url:
+                      type: string
+                    version:
+                      type: string
+                    digest:
+                      type: string
+                    description:
+                      type: string
+                    capabilities:
+                      type: array
+                      items:
+                        type: string
+                    representativeQueries:
+                      type: array
+                      items:
+                        type: string
+            status:
+              type: object
+              properties:
+                verified:
+                  type: boolean
+                verifiedPublisher:
+                  type: string
+                evaluationScore:
+                  type: number
+                egressPolicyName:
+                  type: string
+                reason:
+                  type: string
+                lastEvaluatedAt:
+                  type: string

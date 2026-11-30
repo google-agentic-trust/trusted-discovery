@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 940" width="100%" height="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <!-- Layer Band Gradients -->
+    <linearGradient id="l3Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c2442" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="l2Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#062e26" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#082824" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#0c212b" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="l1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c1d34" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#1e1b2e" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Card Header Gradients -->
+    <linearGradient id="blueHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="emeraldHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="indigoHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="amberHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+
+    <!-- Soft Drop Shadow -->
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#a5b4fc"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="940" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="80" x2="1280" y2="80"/>
+    <line x1="0" y1="265" x2="1280" y2="265"/>
+    <line x1="0" y1="575" x2="1280" y2="575"/>
+  </g>
+
+  <!-- ==================== TITLE BANNER ==================== -->
+  <text x="40" y="42" fill="#f8fafc" font-size="22" font-weight="700" letter-spacing="0.3">
+    Trusted-Discovery — 3-Layer Reference Architecture
+  </text>
+  <text x="40" y="65" fill="#94a3b8" font-size="13.2">
+    Pre-invocation discovery &amp; cryptographic trust (ARD 1.0 &amp; AI Catalog) for any AI agent client, plus optional runtime adapters
+  </text>
+
+  <!-- Legend Pills Top Right -->
+  <g transform="translate(836, 22)">
+    <rect x="0" y="0" width="186" height="28" rx="14" fill="#064e3b" stroke="#10b981" stroke-width="1.2"/>
+    <circle cx="16" cy="14" r="5" fill="#34d399"/>
+    <text x="28" y="18" fill="#ecfdf5" font-size="11.2" font-weight="600">trusted-discovery (Core)</text>
+
+    <rect x="198" y="0" width="210" height="28" rx="14" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.2" stroke-dasharray="4,2"/>
+    <circle cx="214" cy="14" r="5" fill="#a5b4fc"/>
+    <text x="226" y="18" fill="#e0e7ff" font-size="11.2" font-weight="600">Optional Runtime Adapters</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 3: AI AGENT CLIENTS & ORCHESTRATORS                                 -->
+  <!-- ========================================================================= -->
+  <rect x="36" y="92" width="1208" height="142" rx="14" fill="url(#l3Grad)" stroke="#0284c7" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <rect x="54" y="106" width="376" height="26" rx="6" fill="#0369a1" opacity="0.95"/>
+  <text x="66" y="123" fill="#f0f9ff" font-size="11.8" font-weight="700" letter-spacing="0.5">
+    LAYER 3 · AI AGENT CLIENTS &amp; ORCHESTRATORS
+  </text>
+
+  <!-- Card L3-A (Primary): Local AI Agent Clients & Harnesses -->
+  <g transform="translate(54, 142)">
+    <rect x="0" y="0" width="570" height="76" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4"/>
+    <rect x="0" y="0" width="8" height="76" rx="4" fill="#38bdf8"/>
+    <text x="22" y="25" fill="#f8fafc" font-size="14" font-weight="700">Local AI Agent Clients &amp; Coding Harnesses</text>
+    <text x="22" y="45" fill="#bae6fd" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Gemini CLI · Claude Code · .mcp.json · Agent Skills · A2A</text>
+    <text x="22" y="64" fill="#94a3b8" font-size="11.2">Discovers &amp; syncs verified MCP servers, A2A cards &amp; SKILL.md bundles locally</text>
+  </g>
+
+  <!-- Card L3-B (Optional): Orchestrators & Platforms -->
+  <g transform="translate(654, 142)">
+    <rect x="0" y="0" width="570" height="76" rx="10" fill="#0f172a" stroke="#818cf8" stroke-width="1.3" stroke-dasharray="5,3"/>
+    <rect x="0" y="0" width="8" height="76" rx="4" fill="#818cf8"/>
+    <text x="22" y="25" fill="#e0e7ff" font-size="14" font-weight="700">Orchestrators &amp; Platforms (Optional)</text>
+    <text x="22" y="45" fill="#c7d2fe" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">google/ax · Custom Go SDK Apps · Kubernetes GitOps</text>
+    <text x="22" y="64" fill="#94a3b8" font-size="11.2">Resolves verified MCP, A2A peers &amp; skills via pkg/axprovider or CRDs</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 2: DISCOVERY, TRUST & POLICY LAYER (trusted-discovery)              -->
+  <!-- ========================================================================= -->
+  <rect x="36" y="284" width="1208" height="252" rx="14" fill="url(#l2Grad)" stroke="#10b981" stroke-width="2.2" filter="url(#shadow)"/>
+
+  <!-- Step 1 routing lines (drawn behind Layer 2 header badge so text stays clean) -->
+  <line x1="232" y1="218" x2="232" y2="336" stroke="#38bdf8" stroke-width="2.3" marker-end="url(#arrowBlue)"/>
+  <path d="M 939 218 L 939 258 L 232 258" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-dasharray="5,3"/>
+
+  <!-- Layer 2 Header Strip -->
+  <rect x="54" y="300" width="575" height="28" rx="6" fill="url(#emeraldHeader)"/>
+  <text x="68" y="318" fill="#ffffff" font-size="12.2" font-weight="700" letter-spacing="0.5">
+    LAYER 2 · DISCOVERY, TRUST &amp; POLICY LAYER (trusted-discovery)
+  </text>
+  <text x="646" y="318" fill="#6ee7b7" font-size="11.5" font-weight="600">
+    Zero-dep Go · Runs as CLI, Go SDK, HTTP Server, or K8s Controller
+  </text>
+
+  <!-- Card L2-1: Unified Catalog & Discovery -->
+  <g transform="translate(54, 342)">
+    <rect x="0" y="0" width="356" height="174" rx="10" fill="#09151b" stroke="#34d399" stroke-width="1.5"/>
+    <rect x="0" y="0" width="356" height="34" rx="10" fill="#065f46"/>
+    <text x="16" y="22" fill="#ecfdf5" font-size="13" font-weight="700">1. Catalog &amp; Discovery</text>
+    <text x="196" y="22" fill="#a7f3d0" font-size="10.2" font-family="ui-monospace, monospace">pkg/client · registry</text>
+
+    <text x="16" y="56" fill="#e2e8f0" font-size="11.8" font-weight="600">• ARD &amp; AI Catalog:</text>
+    <text x="26" y="73" fill="#94a3b8" font-size="11.1">MCP, A2A, Skills &amp; API entries</text>
+
+    <text x="16" y="95" fill="#e2e8f0" font-size="11.8" font-weight="600">• Well-Known Manifests &amp; Files:</text>
+    <text x="26" y="112" fill="#94a3b8" font-size="11.1">/.well-known/ard.json &amp; ai-catalog.json</text>
+
+    <text x="16" y="134" fill="#e2e8f0" font-size="11.8" font-weight="600">• Search, Overlays &amp; Federation:</text>
+    <text x="26" y="151" fill="#94a3b8" font-size="11.1">POST /search · /explore · /agents · referrals</text>
+  </g>
+
+  <!-- Card L2-2: 3-Contributor Trust Engine -->
+  <g transform="translate(462, 342)">
+    <rect x="0" y="0" width="356" height="174" rx="10" fill="#09151b" stroke="#34d399" stroke-width="1.5"/>
+    <rect x="0" y="0" width="356" height="34" rx="10" fill="#065f46"/>
+    <text x="16" y="22" fill="#ecfdf5" font-size="13" font-weight="700">2. 3-Contributor Trust Engine</text>
+    <text x="260" y="22" fill="#a7f3d0" font-size="10.2" font-family="ui-monospace, monospace">pkg/identity</text>
+
+    <text x="16" y="56" fill="#38bdf8" font-size="11.8" font-weight="600">• Publisher JWS (Provenance):</text>
+    <text x="26" y="73" fill="#94a3b8" font-size="11.1">did:web ES256 · urn:air authority binding</text>
+
+    <text x="16" y="95" fill="#fbbf24" font-size="11.8" font-weight="600">• Assessor JWS (Evaluation):</text>
+    <text x="26" y="112" fill="#94a3b8" font-size="11.1">Detached security &amp; behavioral report cards</text>
+
+    <text x="16" y="134" fill="#34d399" font-size="11.8" font-weight="600">• Composite JWS (Catalog Chain):</text>
+    <text x="26" y="151" fill="#94a3b8" font-size="11.1">Chains manifests via basedOnManifests[]</text>
+  </g>
+
+  <!-- Card L2-3: Sync & Policy Compiler -->
+  <g transform="translate(870, 342)">
+    <rect x="0" y="0" width="354" height="174" rx="10" fill="#09151b" stroke="#34d399" stroke-width="1.5"/>
+    <rect x="0" y="0" width="354" height="34" rx="10" fill="#065f46"/>
+    <text x="16" y="22" fill="#ecfdf5" font-size="13" font-weight="700">3. Sync &amp; Policy Compiler</text>
+    <text x="206" y="22" fill="#a7f3d0" font-size="10.2" font-family="ui-monospace, monospace">pkg/client · policy</text>
+
+    <text x="16" y="56" fill="#6ee7b7" font-size="11.8" font-weight="600">• Local Harness Writers (Default):</text>
+    <text x="26" y="73" fill="#94a3b8" font-size="11.1">--target gemini | claude | mcp-json</text>
+
+    <text x="16" y="95" fill="#e2e8f0" font-size="11.8" font-weight="600">• Optional Runtime Adapters:</text>
+    <text x="26" y="112" fill="#94a3b8" font-size="11.1">--target ax · --target k8s (EgressPolicy)</text>
+
+    <text x="16" y="134" fill="#fb7185" font-size="11.8" font-weight="600">• Fail-Closed Policy Gating:</text>
+    <text x="26" y="151" fill="#94a3b8" font-size="11.1">Blocks unsigned, tampered, or untrusted entries</text>
+  </g>
+
+  <!-- Horizontal Connectors Inside Layer 2 (Steps 2 & 3) -->
+  <line x1="410" y1="429" x2="456" y2="429" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrowEmerald)"/>
+  <circle cx="433" cy="409" r="11" fill="#059669" stroke="#6ee7b7" stroke-width="1.2"/>
+  <text x="433" y="413" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">2</text>
+
+  <line x1="818" y1="429" x2="864" y2="429" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrowEmerald)"/>
+  <circle cx="841" cy="409" r="11" fill="#059669" stroke="#6ee7b7" stroke-width="1.2"/>
+  <text x="841" y="413" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">3</text>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 1 CONTAINER BACKGROUND (drawn before L2->L1 routing lines)          -->
+  <!-- ========================================================================= -->
+  <rect x="36" y="596" width="1208" height="316" rx="14" fill="url(#l1Grad)" stroke="#0284c7" stroke-width="1.8" filter="url(#shadow)"/>
+
+  <!-- ========================================================================= -->
+  <!-- L2 -> L1 ROUTING LINES (drawn behind Layer 1 header badge & text)         -->
+  <!-- ========================================================================= -->
+  <!-- Trunk down from L2 Card 3 to horizontal bus at y=550 -->
+  <line x1="1039" y1="516" x2="1039" y2="550" stroke="#34d399" stroke-width="2.4"/>
+  <!-- Primary branch left to Local Workspaces (x=239) -->
+  <path d="M 1039 550 L 239 550 L 239 650" fill="none" stroke="#34d399" stroke-width="2.4" marker-end="url(#arrowEmerald)"/>
+  <!-- Optional branch middle to Orchestrators & K8s (x=639) -->
+  <path d="M 639 550 L 639 650" fill="none" stroke="#a5b4fc" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowIndigo)"/>
+  <!-- Optional branch right to Egress Gateway & IdP (x=1039) -->
+  <path d="M 1039 550 L 1039 650" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowAmber)"/>
+
+  <!-- Layer 1 Header Strip (masks routing lines behind solid badge & strip) -->
+  <rect x="54" y="612" width="548" height="28" rx="6" fill="url(#blueHeader)"/>
+  <text x="68" y="630" fill="#ffffff" font-size="12" font-weight="700" letter-spacing="0.5">
+    LAYER 1 · EXECUTION TARGETS &amp; OPTIONAL ENFORCEMENT
+  </text>
+  <rect x="612" y="614" width="510" height="24" rx="4" fill="#131c31"/>
+  <text x="622" y="630" fill="#bae6fd" font-size="11.3" font-weight="600">
+    Local Client Configs (Built-In) · Optional K8s, google/ax &amp; Sandbox Adapters
+  </text>
+
+  <!-- Card L1-1 (Primary): Local Workspaces & Harnesses -->
+  <g transform="translate(54, 656)">
+    <rect x="0" y="0" width="370" height="234" rx="10" fill="#081a24" stroke="#34d399" stroke-width="1.6"/>
+    <rect x="0" y="0" width="370" height="34" rx="10" fill="url(#emeraldHeader)"/>
+    <text x="16" y="22" fill="#ffffff" font-size="13.2" font-weight="700">Local Workspaces &amp; Harnesses</text>
+
+    <text x="16" y="58" fill="#6ee7b7" font-size="11.8" font-weight="600">• Gemini CLI (--target gemini):</text>
+    <text x="26" y="75" fill="#cbd5e1" font-size="11.1">Writes .gemini/settings.json &amp; verified</text>
+    <text x="26" y="91" fill="#cbd5e1" font-size="11.1">skills into .agents/skills/</text>
+
+    <text x="16" y="118" fill="#6ee7b7" font-size="11.8" font-weight="600">• Claude Code &amp; MCP Clients:</text>
+    <text x="26" y="135" fill="#cbd5e1" font-size="11.1">Writes .mcp.json &amp; .claude/skills/ via</text>
+    <text x="26" y="151" fill="#cbd5e1" font-size="11.1">--target claude or --target mcp-json</text>
+
+    <text x="16" y="178" fill="#38bdf8" font-size="11.8" font-weight="600">• Zero Cluster Dependencies:</text>
+    <text x="26" y="195" fill="#94a3b8" font-size="11.1">No K8s or proxy required; checks SHA-256</text>
+    <text x="26" y="211" fill="#94a3b8" font-size="11.1">digests before saving any SKILL.md</text>
+  </g>
+
+  <!-- Card L1-2 (Optional): Orchestrators & Kubernetes -->
+  <g transform="translate(454, 656)">
+    <rect x="0" y="0" width="370" height="234" rx="10" fill="#0f1123" stroke="#818cf8" stroke-width="1.4" stroke-dasharray="5,3"/>
+    <rect x="0" y="0" width="370" height="34" rx="10" fill="#3730a3"/>
+    <text x="16" y="22" fill="#e0e7ff" font-size="13.2" font-weight="700">Optional: Orchestrators &amp; K8s</text>
+
+    <text x="16" y="58" fill="#c7d2fe" font-size="11.8" font-weight="600">• google/ax Provider (pkg/axprovider):</text>
+    <text x="26" y="75" fill="#94a3b8" font-size="11.1">ResolveMCP, ResolveA2A &amp; SetupSkills</text>
+    <text x="26" y="91" fill="#94a3b8" font-size="11.1">for declarative Workspace manifests</text>
+
+    <text x="16" y="118" fill="#c7d2fe" font-size="11.8" font-weight="600">• Kubernetes CRDs (deploy/):</text>
+    <text x="26" y="135" fill="#94a3b8" font-size="11.1">AgentResource &amp; AgentTrustPolicy CRDs</text>
+    <text x="26" y="151" fill="#94a3b8" font-size="11.1">reconciled by trust-controller</text>
+
+    <text x="16" y="178" fill="#c7d2fe" font-size="11.8" font-weight="600">• Sandboxed Runtimes (e.g., Substrate):</text>
+    <text x="26" y="195" fill="#94a3b8" font-size="11.1">Plugs into gVisor / MicroVM actor pools</text>
+    <text x="26" y="211" fill="#94a3b8" font-size="11.1">(agent-substrate/substrate, ate.dev)</text>
+  </g>
+
+  <!-- Card L1-3 (Optional): Egress Gateway & Identity -->
+  <g transform="translate(854, 656)">
+    <rect x="0" y="0" width="370" height="234" rx="10" fill="#0f1123" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="5,3"/>
+    <rect x="0" y="0" width="370" height="34" rx="10" fill="url(#amberHeader)"/>
+    <text x="16" y="22" fill="#fffbeb" font-size="13.2" font-weight="700">Optional: Egress Gateway &amp; IdP</text>
+
+    <text x="16" y="58" fill="#fde68a" font-size="11.8" font-weight="600">• Default-Deny EgressPolicy:</text>
+    <text x="26" y="75" fill="#94a3b8" font-size="11.1">Enforces exact verified dnsName, port &amp;</text>
+    <text x="26" y="91" fill="#94a3b8" font-size="11.1">path allowlists (e.g., atenet-egress)</text>
+
+    <text x="16" y="118" fill="#fde68a" font-size="11.8" font-weight="600">• Out-of-Sandbox Credential Injection:</text>
+    <text x="26" y="135" fill="#94a3b8" font-size="11.1">Replaces placeholder headers via</text>
+    <text x="26" y="151" fill="#94a3b8" font-size="11.1">secret://&lt;provider&gt; or actorJwt rules</text>
+
+    <text x="16" y="178" fill="#fde68a" font-size="11.8" font-weight="600">• SPIFFE / OIDC Workload Identity:</text>
+    <text x="26" y="195" fill="#94a3b8" font-size="11.1">Verifies short-lived actorJwt via JWKS</text>
+    <text x="26" y="211" fill="#94a3b8" font-size="11.1">(e.g., ate-idp-server); 0 keys in sandbox</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- INTER-LAYER STEP PILLS (drawn on top of gap background & routing lines)   -->
+  <!-- ========================================================================= -->
+  <rect x="64" y="246" width="336" height="24" rx="12" fill="#0c2442" stroke="#38bdf8" stroke-width="1.2"/>
+  <circle cx="80" cy="258" r="9" fill="#0284c7"/>
+  <text x="80" y="262" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">1</text>
+  <text x="95" y="262" fill="#e0f2fe" font-size="10.8" font-weight="600">Discover feeds / registries (POST /search)</text>
+
+  <rect x="774" y="246" width="144" height="24" rx="12" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.1"/>
+  <text x="846" y="262" text-anchor="middle" fill="#e0e7ff" font-size="10.4" font-weight="600">Optional: via SDK / ax</text>
+
+  <!-- Step 4 Pills inside gap y=536..596 -->
+  <rect x="86" y="562" width="306" height="24" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.2"/>
+  <circle cx="102" cy="574" r="9" fill="#059669"/>
+  <text x="102" y="578" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="700">4</text>
+  <text x="117" y="578" fill="#ecfdf5" font-size="10.6" font-weight="600">Sync verified MCP &amp; SKILL.md configs</text>
+
+  <rect x="514" y="562" width="250" height="24" rx="12" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.1"/>
+  <text x="639" y="578" text-anchor="middle" fill="#e0e7ff" font-size="10.4" font-weight="600">4b · Resolve ax / K8s (optional)</text>
+
+  <rect x="902" y="562" width="274" height="24" rx="12" fill="#2b1908" stroke="#f59e0b" stroke-width="1.1"/>
+  <text x="1039" y="578" text-anchor="middle" fill="#fde68a" font-size="10.4" font-weight="600">4c · Compile EgressPolicy (optional)</text>
+</svg>

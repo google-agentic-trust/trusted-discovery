@@ -1,0 +1,38 @@
+{
+  "apiVersion": "trust.trusted-discovery.dev/v1alpha1",
+  "kind": "AgentTrustPolicy",
+  "metadata": {
+    "name": "default-atespace-policy",
+    "atespace": "default"
+  },
+  "spec": {
+    "targetAtespace": "default",
+    "requireSignedManifest": true,
+    "requirePublisherBinding": true,
+    "requiredAttestationTypes": [
+      "SLSA-v1.0",
+      "SOC2-Type2"
+    ],
+    "trustedEvaluators": [
+      "did:web:eval.trust.example.org",
+      "did:web:registry.example.org"
+    ],
+    "requireRuntimeEvaluation": true,
+    "minimumRuntimeTrustScore": 0.90,
+    "allowedRuntimeVerdicts": [
+      "APPROVED"
+    ],
+    "evaluationRequirements": {
+      "requireEvaluationReport": true,
+      "minOverallScore": 90.0,
+      "requiredSignals": [
+        "1.1.1",
+        "1.3.1",
+        "3.1.1"
+      ]
+    },
+    "egressConfig": {
+      "enableActorJwtInjection": true
+    }
+  }
+}
